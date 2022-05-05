@@ -10,13 +10,7 @@
 ### 家属
 ### 移民
 
-## 银行
-### 办卡
-
-https://github.com/run2sg/run2sg/wiki/%E9%93%B6%E8%A1%8C
-
-### 汇款
-### 汇率
+## [银行]( https://github.com/run2sg/run2sg/wiki/%E9%93%B6%E8%A1%8C)
 
 ## 消费
 ### 电话
