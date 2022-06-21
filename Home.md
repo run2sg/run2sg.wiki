@@ -17,6 +17,8 @@
 ### 上网
 ### 吃饭
 ### 交通
+[中新两国驾照该如何转换？](https://www.yan.sg/liangogujiazhaonhuhaunge/)
+
 
 ## 住房
 ### 地图
